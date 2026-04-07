@@ -1,4 +1,4 @@
-const mongoose= require("mongoose")
+const mongoose= require('mongoose')
 
 const TodoSchema= new mongoose.Schema({
     title:{
@@ -8,8 +8,13 @@ const TodoSchema= new mongoose.Schema({
     description:{
         type: String,
         required: true,
-    }},
-    {
+    },
+    createdBy:{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "User"
+    }
+},
+{
     timestamps: true,
 })
 

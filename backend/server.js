@@ -1,6 +1,6 @@
 const app = require("./src/app")
 
-const PORT = 7054
+const PORT = 7054;
 
 const connectDB = require("./src/config/db")
 connectDB()
